@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon Noël tranquille 🎄</title>
+<style>
+:root{--blue:#245b91;--pale:#eaf4ff;--ink:#20364d;--white:#fff;--line:#c9def3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(180deg,#eaf5ff,#fff 65%);color:var(--ink);padding:16px}
+main{max-width:760px;margin:auto}
+header{background:#dceeff;border:2px solid #c5ddf5;border-radius:22px;padding:22px;text-align:center}
+h1{margin:0 0 8px;color:#245b91;font-size:2rem}
+header p{margin:0}
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}
+nav button,.action{border:0;border-radius:14px;padding:11px 15px;background:#dceeff;color:#214d78;font-weight:bold;cursor:pointer}
+nav button.active,.action{background:#245b91;color:white}
+section{display:none;background:white;border:1px solid var(--line);border-radius:18px;padding:18px;margin:12px 0;box-shadow:0 3px 12px #245b9110}
+section.active{display:block}
+h2{color:#245b91;margin-top:0}
+h3{margin-bottom:8px;color:#356b9c}
+.task{display:flex;gap:10px;align-items:flex-start;padding:10px;border-bottom:1px solid #edf3fa}
+.task:last-child{border:0}
+.task input{width:19px;height:19px;accent-color:#245b91;flex-shrink:0;margin-top:2px}
+.task label{line-height:1.4}
+.small{color:#58718a;font-size:.94rem}
+.pill{display:inline-block;background:#edf6ff;border-radius:20px;padding:5px 10px;margin:3px;font-size:.9rem}
+textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit}
+.tip{background:#f0f7ff;border-left:4px solid #78a9d8;padding:12px;border-radius:10px;margin:10px 0}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>🎄 Mon Noël tranquille 🎄</h1>
+<p>Mon petit planning pour profiter de Noël à mon rythme 💙</p>
+</header>
+<nav>
+<button class="active" data-tab="jours">📅 Mes journées</button>
+<button data-tab="stress">🫧 Anti-stress</button>
+<button data-tab="espace">💙 Mon espace</button>
+</nav>
+
+<section id="jours" class="active">
+<h2>📅 Mes journées de Noël</h2>
+<h3>🎅 Jeudi 24 décembre</h3>
+<p class="small">Je prends mon temps et je peux faire des pauses quand j'en ai besoin.</p>
+<div class="task"><input type="checkbox" id="d24a"><label for="d24a"><b>9h – Réveil</b><br>Me réveiller et prendre mon médicament du matin.</label></div>
+<div class="task"><input type="checkbox" id="d24b"><label for="d24b"><b>10h – Douche</b><br>Prendre ma douche tranquillement.</label></div>
+<div class="task"><input type="checkbox" id="d24c"><label for="d24c"><b>Après la douche – Préparation</b><br>M'habiller avec les affaires préparées la veille.</label></div>
+<div class="task"><input type="checkbox" id="d24d"><label for="d24d"><b>Me coiffer</b><br>Me lisser les cheveux.</label></div>
+<div class="task"><input type="checkbox" id="d24e"><label for="d24e"><b>18h – Médicament</b><br>Prendre mon médicament du soir.</label></div>
+<div class="task"><input type="checkbox" id="d24f"><label for="d24f"><b>Le soir</b><br>Me maquiller et profiter du réveillon.</label></div>
+<h3>🎒 Mes affaires à vérifier (préparées la veille)</h3>
+<div id="bag24">
+<div class="task"><input type="checkbox" id="b1"><label for="b1">Mes objets anti-stress</label></div>
+<div class="task"><input type="checkbox" id="b2"><label for="b2">Mon médicament de 18h</label></div>
+<div class="task"><input type="checkbox" id="b3"><label for="b3">Mon livre</label></div>
+<div class="task"><input type="checkbox" id="b4"><label for="b4">Mon coloriage et mes crayons</label></div>
+<div class="task"><input type="checkbox" id="b5"><label for="b5">Des jeux pour jouer seule</label></div>
+<div class="task"><input type="checkbox" id="b6"><label for="b6">Mon doudou</label></div>
+<div class="task"><input type="checkbox" id="b7"><label for="b7">Mon casque et mes protections anti-bruit</label></div>
+<div class="task"><input type="checkbox" id="b8"><label for="b8">Mon maquillage</label></div>
+</div>
+<hr style="border:0;border-top:1px solid #e3edf7;margin:20px 0">
+<h3>🎁 Vendredi 25 décembre</h3>
+<p class="small">Une journée en famille, avec des moments pour souffler si j'en ai besoin.</p>
+<div class="task"><input type="checkbox" id="d25a"><label for="d25a"><b>Aller chez Mamie</b><br>Me rendre chez ma mamie.</label></div>
+<div class="task"><input type="checkbox" id="d25b"><label for="d25b"><b>Ouverture des cadeaux</b><br>Ouvrir les cadeaux chez Mamie. 🎁</label></div>
+<div class="task"><input type="checkbox" id="d25c"><label for="d25c"><b>Rester chez Mamie</b><br>Profiter de la journée chez Mamie.</label></div>
+<div class="task"><input type="checkbox" id="d25d"><label for="d25d"><b>Repas de Noël</b><br>Manger le repas chez Mamie. 🍽️</label></div>
+<div class="task"><input type="checkbox" id="d25e"><label for="d25e"><b>Après le repas</b><br>Faire des jeux et profiter du moment. 🎲</label></div>
+<div class="tip">💙 Le planning du 25 reste flexible : tu peux prendre une pause au calme entre deux moments.</div>
+</section>
+
+<section id="stress">
+<h2>🫧 Mes astuces anti-stress</h2>
+<div class="tip"><b>Quand il y a trop de bruit</b><br>Mettre mon casque ou mes protections anti-bruit, m'éloigner un peu et faire une pause.</div>
+<div class="tip"><b>Quand je me sens dépassée</b><br>Aller dans un endroit plus calme, m'installer confortablement et prendre un objet anti-stress.</div>
+<div class="tip"><b>Quand j'ai du mal à parler</b><br>Je peux montrer ou écrire : « J'ai besoin de calme, je parlerai quand je pourrai. »</div>
+<div class="tip"><b>Quand je suis fatiguée</b><br>Je peux m'asseoir, lire, colorier ou jouer seule. Je n'ai pas besoin de participer à tout.</div>
+<div class="tip"><b>Quand la lumière me gêne</b><br>Je peux changer de place ou regarder ailleurs quelques instants.</div>
+</section>
+
+<section id="espace">
+<h2>💙 Mon espace</h2>
+<p>Mes petites phrases à garder en tête :</p>
+<p><span class="pill">J'ai le droit de faire une pause.</span><span class="pill">Je peux jouer seule.</span><span class="pill">Je peux mettre mon casque.</span><span class="pill">Je peux prendre mon temps.</span></p>
+<div class="tip">« Je suis contente d'être avec vous, mais j'ai besoin d'un petit moment au calme. »</div>
+<div class="tip">« Je t'aime. » 💙</div>
+<h3>Comment je me sens ?</h3>
+<textarea id="notes" placeholder="Je peux écrire ici ce que je ressens ou ce dont j'ai besoin..."></textarea>
+<p class="small">Les cases cochées et tes notes restent enregistrées sur cet appareil.</p>
+</section>
+</main>
+<script>
+document.querySelectorAll('nav button').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+ document.querySelectorAll('main section').forEach(s=>s.classList.remove('active'));
+ btn.classList.add('active');document.getElementById(btn.dataset.tab).classList.add('active');
+}));
+document.querySelectorAll('input[type=checkbox]').forEach((el)=>{
+ const key='noel_'+el.id; el.checked=localStorage.getItem(key)==='true';
+ el.addEventListener('change',()=>localStorage.setItem(key,el.checked));
+});
+const notes=document.getElementById('notes');notes.value=localStorage.getItem('noel_notes')||'';
+notes.addEventListener('input',()=>localStorage.setItem('noel_notes',notes.value));
+</script>
+</body>
+</html>
